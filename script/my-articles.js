@@ -1,0 +1,1 @@
+const API_BASE_URL = 'https://blogs2.csm.linkpc.net/api/v1';
