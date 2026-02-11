@@ -1,0 +1,54 @@
+/* .card{
+    width: 600px;
+    border-radius: 5px;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 1px 1px 15px #80808098;
+}
+.add_student{
+    width: 100%;
+    background: #1e73ff;
+    color: white;
+    padding: 12px;
+    font-size: 20px;
+    border-radius: 6px 6px 0 0;
+}
+.form{
+    width: 100%;
+    padding: 15px 15px;
+}
+label{
+    font-size: 17px;
+    font-weight: 500;
+}
+input, select{
+    display: flex;
+    width: 100%;
+    margin: 8px auto;
+    padding: 8px 10px;
+    border-radius: 5px;
+    font-size: 17px;
+    border: 2px solid #201f1f;
+}
+select{
+    padding: 8px 5px;
+} */
+
+.border-male {
+    border-left: 6px solid blue;
+}
+
+.border-female {
+    border-left: 6px solid orange;
+}
+button{
+    width: 100%;
+    background: #1e73ff;
+    font-size: 17px;
+    color: white;
+    padding: 8px;
+    margin-top: 7px;
+    text-align: center;
+    border-width: 0;
+    border-radius: 5px;
+}

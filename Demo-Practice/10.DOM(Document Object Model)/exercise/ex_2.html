@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Subject</h2>
+    HTML: <input type="checkbox" name = "subject" value="HTML">
+    CSS: <input type="checkbox" name = "subject" value="CSS">
+    JavaScript: <input type="checkbox" name = "subject" value="JavaScript">
+    PHP: <input type="checkbox" name = "subject" value="PHP">
+    Laravel: <input type="checkbox" name = "subject" value="Laravel">
+    <button onclick="submit()">Submit</button>
+
+    <h4 class="result">Subject : </h4>
+</body>
+<script>
+    let getSubjects = document.getElementsByName("subject");
+    // alert(getSubjects);
+    let result = document.querySelector(".result");
+    function submit(){
+        let arrays = [];
+        for(let e of getSubjects){
+            if(e.checked){
+                arrays.push(e);
+            }
+        }
+        // alert(arrays);
+        result.innerHTML = 'Subject : ';
+        arrays.forEach((e, i)=> {
+            // alert(e.value);
+            if(i == 0){
+                result.innerHTML += e.value;
+            }else if(i+1 == arrays.length){
+                result.innerHTML += ` and ${e.value}`;
+            }else{
+                result.innerHTML += `, ${e.value}`;
+            }
+        });
+    }
+</script>
+</html>

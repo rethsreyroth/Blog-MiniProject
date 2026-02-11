@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>2.How to create element and remove element</h1>
+    <ul id="ul">
+
+    </ul>
+</body>
+<script>
+    // **...Create new element
+    // **document.createElement("tagName")
+    let ul = document.getElementById("ul");
+    let li = document.createElement("li");
+    let li_1 = document.createElement("li");
+    let li_2 = document.createElement("li");
+    let li_3 = document.createElement("li");
+
+    li_1.innerHTML
+
+    //add new element to ul
+    //**parentElement.appendChild(ChildElement)
+    ul.appendChild(li);
+    ul.appendChild(li_1)
+    ul.appendChild(li_2)
+    ul.appendChild(li_3)
+
+    //remove() use to remmove element HTML
+    //**element.remove()
+    li.remove();
+    console.log(ul)
+</script>
+</html>

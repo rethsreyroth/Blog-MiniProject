@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .text{
+        color: chocolate;
+    }
+</style>
+<body>
+    <p>welcome</p>
+
+    <img  class="img" name="img">
+
+</body>
+<script>
+    // 4.setAtrribute() is a function in Dom use to create new atrribute name
+    // element.setAtrribute("nameAtrribute", "value");
+    let p = document.getElementsByTagName("p");
+    p[0].setAttribute("class", 'text')
+    console.log(p[0]);
+
+    let img = document.querySelector(".img");
+    img.setAttribute("src", "Masha.png")
+    console.log(img)    
+
+    // atrribute readOnly or disable = can't input
+
+    //**...emlement.removeAttribute("atrributeName")
+    img.removeAttribute("src");
+    console.log(img)
+</script>
+</html>

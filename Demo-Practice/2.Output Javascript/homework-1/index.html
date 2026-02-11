@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <section class="form-input">
+        <div class="container">
+            <!-- <div class="input-group">
+                <h1 class="title">Register Student</h1> -->
+                <!-- ----------Form Input----------- -->
+                <!-- <label for="f-name">First name</label><br>
+                <input class="form-control" type="text" id="f-name"><br><br>
+                
+                <label for="l-name">Last name</label><br>
+                <input class="form-control" type="text" id="l-name"><br><br>
+
+                <label for="email">Email</label><br>
+                <input class="form-control" type="text" id="email"><br><br>
+
+                <label for="tel">Phone</label><br>
+                <input class="form-control" type="text" id="tel"><br><br>
+
+                <label for="school">School</label><br>
+                <input class="form-control" type="text" id="school"><br><br>
+
+                <label for="year">Year</label><br>
+                <input class="form-control" type="text" id="year"><br><br>
+
+                <br>
+                <button onclick="getForm()">Submit</button>
+
+            </div> -->
+
+            <form class="input-group" action="">
+                <h1 class="title">Register Student</h1>
+                <!-- ----------Form Input----------- -->
+                <label for="f-name">First name</label><br>
+                <input class="form-control" type="text" id="f-name"><br><br>
+                
+                <label for="l-name">Last name</label><br>
+                <input class="form-control" type="text" id="l-name"><br><br>
+
+                <label for="email">Email</label><br>
+                <input class="form-control" type="text" id="email"><br><br>
+
+                <label for="tel">Phone</label><br>
+                <input class="form-control" type="text" id="tel"><br><br>
+
+                <label for="school">School</label><br>
+                <input class="form-control" type="text" id="school"><br><br>
+
+                <label for="year">Year</label><br>
+                <input class="form-control" type="text" id="year"><br><br>
+
+                <br>
+                <button type="button" onclick="getForm()">Submit</button>
+
+                <div class="card-result" style="width: 100%; border: 2px solid cornflowerblue; margin-top: 10px; padding: 10px;">
+                    <div id="first-name">First Name : </div>
+                    <div id="last-name">Last Name : </div>
+                    <div id="re-email">Email : </div>
+                    <div id="re-tel">Phone : </div>
+                    <div id="re-school">School : </div>
+                    <div id="re-year">Year : </div>
+                </div>
+            </form>  
+        </div>
+    </section>
+
+    
+
+
+    <script>
+        function getForm(){
+            console.log(document.getElementById("f-name").value);
+            console.log(document.getElementById("l-name").value);
+            console.log(document.getElementById("email").value);
+            console.log(document.getElementById("tel").value);
+            console.log(document.getElementById("school").value);
+            console.log(document.getElementById("year").value);
+
+            document.getElementById("first-name").innerText = "First Name : " + document.getElementById("f-name").value;
+            document.getElementById("last-name").innerText = "last Name : " + document.getElementById("l-name").value;
+            document.getElementById("re-email").innerText = "Email : " + document.getElementById("email").value;
+            document.getElementById("re-tel").innerText = "Phone : " + document.getElementById("tel").value;
+            document.getElementById("re-school").innerText = "School : " + document.getElementById("school").value;
+            document.getElementById("re-year").innerText = "Year : " + document.getElementById("year").value;
+
+            // for clear input after submit
+            document.getElementById("f-name").value = "";
+            document.getElementById("l-name").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("tel").value = "";
+            document.getElementById("school").value = "";
+            document.getElementById("year").value = "";
+
+            
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //type of function*ប្រភេទរបស់function២គឺreturn​​​ type​ និងNoreturn​​​ type
+
+        //1.No parameter no return:Startic
+        // sum = () =>{
+        //     console.log(1 + 2);
+        // }
+        // sum();
+
+
+        //2.With parameter, but no return:dynamic
+        //NaN = Not a Number
+        // sum = (a, b = 4) =>{
+        //     console.log(a);
+        //     console.log(b);
+        //     console.log(a+b);
+        // }
+        // sum(2);
+        // console.log(sum(2));
+
+        //3.no parametor but with return:stactic
+        // sum = () =>{
+        //     let a = 10;
+        //     let b = 20;
+        //     return a + b;
+        // }
+        // // console.log(sum());
+        
+        // ShowResult = () =>{
+        //     console.log(sum() + 10);
+        // }
+        // ShowResult();
+
+
+        //4.with parametor and return: dynamic
+        sum = (a, b) =>{
+            return a + b;
+        }
+        console.log(sum(10, 19))
+        
+        ShowResult = () =>{
+            console.log(sum(15, 30) + 19);
+        }
+        ShowResult();
+    </script>
+</body>
+</html>

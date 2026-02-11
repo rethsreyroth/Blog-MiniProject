@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array and Control Flow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="add-fruit">
+        <div class="card-content">
+            <h2>Add Fruit</h2>
+            <form action="" id="reset">
+                <input id="fruit" type="text" placeholder="Enter fruit name" style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;"><br>
+                <span id="fruit-err" style="color: #bc1212; font-size: 13px;"></span><br>
+                <input id="price" type="text" placeholder="Enter price" style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;"><br>
+                <span id="price-err" style="color: #bc1212;"></span><br>
+                <button onclick="Submit()">Submit</button>
+            </form>
+       </div>
+   
+       <div class="result">
+           <div class="card-content">
+               <h2>Lists Order:</h2>
+               <div style="display: flex; flex-direction: column;">
+                    <h5 id="cards">Fruit Name:Fruit price:</h5>
+               </div>
+           </div>
+           <div class="card-total">
+               <button onclick="TotalPrice(price)">Total Price</button>
+               <h5 id="total-price">Total: </h5>
+           </div>
+       </div>
+    </div>
+</body>
+<script src="main.js"></script>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+</head>
+<body>
+    <!-- document.getElementbyID() == only ID -->
+    <div id="test">
+        Hello DOM
+    </div>
+
+    <div id="subject">Javascript</div>
+    <div id="subjects">
+        <div id="subject">Vue</div>
+    </div>
+
+    <!-- document.querySelector()== catch elemnt by class, ID, type, name -->
+    <p class="text">First Text</p>
+    <div class="texts">
+        <p class="text">1</p>
+        <p class="text">2</p>
+        <p class="text">3</p>
+    </div>
+
+    <input type="text" name="email">email</input>
+</body>
+<script>
+    ////byID
+    // let get_test = document.getElementById("test");
+    // console.log(get_test);
+    // let getsubject = document.getElementById("subject");
+    // let getSubjects = document.getElementById("subjects");
+    // console.log(getsubject);
+    // console.log(getSubjects);
+
+
+    //by(.)class, (#)ID, type, name
+    // let getTexts = document.querySelector(".texts");
+    // console.log(getTexts);
+    // var gettext = document.querySelector(".text");//<p class="text">First Text</p>
+    // var gettext = getTexts.querySelector(".text");//<p class="text">1</p>
+    // let get_subject = document.querySelector("#subjects");
+    // console.log(gettext);
+    // console.log(get_subject);
+    // var myInput = document.querySelector("input[type='text']");
+    // console.log(myInput);
+    // var myInput = document.querySelector("input[name='email']");
+    // console.log(myInput);
+
+
+    //document.querySelectorAll()==catch all and store on nodeList
+    let myText = document.querySelectorAll(".text");
+    console.log(myText);
+    for(let text of myText){
+        console.log(text);
+        text.innerHTML = `Cat`;
+        text.style.background = "pink";
+        text.style.color = "red";
+    }
+
+
+
+</script>
+</html>

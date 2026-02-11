@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- style 2 -->
+    <input type="text" id="id" placeholder="Enter ID"><br><br>
+    <input type="text" id="name" placeholder="Enter Name"><br><br>
+    <input type="text" id="email" placeholder="Enter Email"><br><br>
+
+    <button onclick="addRow()">Add</button><br><br>
+    <table border="1px">
+        <thead >
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            <!-- <tr>
+                <td>1001</td>
+                <td>Lida</td>
+                <td>Email@sun</td>
+            </tr> -->
+        </tbody>
+    </table>
+</body>
+<script>
+    let tbody = document.getElementById("tbody");
+    let id = document.getElementById("id");
+    let name = document.getElementById("name");
+    let email = document.getElementById("email");
+    function addRow(){
+        let tr = document.createElement("tr");
+        let td_1 = document.createElement("td");
+        let td_2 = document.createElement("td");
+        let td_3 = document.createElement("td");
+
+        td_1.innerText = id.value.trim();
+        td_2.innerText = name.value.trim();
+        td_3.innerText = email.value.trim();
+
+
+        tr.appendChild(td_1);
+        tr.appendChild(td_2);
+        tr.appendChild(td_3);
+
+        tbody.appendChild(tr);
+    }
+</script>
+</html>

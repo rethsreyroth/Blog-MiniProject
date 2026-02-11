@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator</title>
+</head>
+<body>
+    <input type="text" id="num1"> + <input type="text" id="num2">
+    <button onclick="Answer()"> = </button>
+    <h3 id="sum">Result : </h3>
+    
+
+    <script>
+        // arimatic operator
+        
+        // console.log(20 +20);
+        // console.log(29 - 2);
+        // console.log(20 *20);
+        // console.log(20 / 2);
+        // console.log(20 % 20);
+        // let a = 4;
+        // a++;
+        // let b = 4;
+        // b--;
+        // console.log(a++);// consol.log(++a) = a++
+        // console.log(++a);//onsol.log(a++) != a++
+        // console.log(a++);
+        // console.log(++a);
+
+        function Answer(){
+            let Num1 = Number(document.getElementById("num1").value);
+            console.log(Num1);
+            let Num2 = Number(document.getElementById("num2").value);
+            console.log(Num2);
+            let Sum = Num1 + Num2;
+            console.log(Sum);
+            console.log(document.getElementById("sum").innerText = "Resulf : "  + Num1 + " + " + Num2 + " = " + Sum);
+            // let sum = Number(document.getElementById("num1").value + document.getElementById("num2").value);
+            // console.log(sum);
+        }
+    </script>
+</body>
+</html>

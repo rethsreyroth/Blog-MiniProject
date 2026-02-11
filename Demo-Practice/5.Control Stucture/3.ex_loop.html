@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="submitform" action="" onsubmit="Submit()">
+        <input type="text" id="num">
+        <button type="submit">Submit</button>
+    </form>
+    <h4 id="result"></h4>
+    <script>
+        function Submit(){
+            event.preventDefault();
+            let submitform = document.getElementById("submitform");
+            let n = document.getElementById("num").value;
+            let result = document.getElementById("result");
+            result.innerHTML = "";
+            for(let i = 1; i <= 10; i++){
+                // document.write(`${n} x ${i} = ${n*i}<br>`);
+                result.innerHTML += `${n} x ${i} = ${n*i} <br>`;
+                
+                submitform.reset();
+            }
+        }
+
+
+
+        // for(let i = 1; i<=10; i++){
+        //     // console.log("2 x " + i + " = " + 2*i);
+        //     // console.log(`2 x ${i} = ${2*i}`);
+        //     // document.write(`2 x ${i} = ${2*i}<br>`);
+
+
+        //     // document.getElementById("i").innerHTML = (`2 x ${i} = ${2*i}<br>`);//result in same line
+        // }
+    </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="addSession()">Set Session</button>
+    <button onclick="getSession()">Get Session</button>
+    <button onclick="remove()">Remove Item</button>
+    <button onclick="clearSession()">Remove Item</button>
+    <div class="result"></div>
+
+    <script>
+        // 1.set data to session storage
+        let username = "admin";
+        let Student = {id: 1, name: 'Sunoo'};
+        let Students = [Student];
+        // console.log(Students);
+        
+        // // ***..sessionStorage .setItem("keyName", "value");
+        // sessionStorage.setItem("User Name", username);
+
+        addSession=()=>{
+            sessionStorage.setItem("User Name", username);
+            sessionStorage.setItem("Student", JSON.stringify(Student));
+            sessionStorage.setItem("Students", JSON.stringify(Students));
+        }
+
+
+        // 2.Get data from session storage
+        // ***..sessionStorage.getItem("keyname");
+        getSession=()=>{
+            let getUsername=sessionStorage.getItem("User Name");
+            // document.writeln(getUsername);
+            let getStudents = JSON.parse(sessionStorage.getItem("Students"));
+            console.log(getStudents);
+            
+            document.querySelector(".result").textContent = getStudents[0].id
+            // document.write(getStudents);
+        }
+        // let getUsername=sessionStorage.getItem("User Name");
+        // // document.writeln(getUsername);
+        // let getStudents = JSON.parse(sessionStorage.getItem("Students"));
+        // console.log(getStudents);
+        
+        // document.querySelector(".result").textContent = getStudents[0].id
+        // // document.write(getStudents);
+
+
+        // 3.Remove item from session storage
+        // ***..sessionStorage.removeItem("keyNamme");
+        // let remove_tem = sessionStorage.removeItem("Student");
+        function remove(){
+            let remove_tem = sessionStorage.removeItem("Student");
+        }
+
+
+        // 4.clear session storage (clear all data in session storage)
+        // ***..sessionStorage.clear();
+        clearSession=()=>{
+            sessionStorage.clear()
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- style 3 -->
+    <input type="number" id="id" placeholder="Enter ID"><br><br>
+    <input type="text" id="name" placeholder="Enter Name"><br><br>
+    <!-- <input type="text" id="email" placeholder="Enter Email"><br><br> -->
+
+    <button onclick="addRow()">Add</button><br><br>
+    <table border="1px">
+        <thead >
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <!-- <th>Email</th> -->
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            <!-- <tr>
+                <td>1001</td>
+                <td>Lida</td>
+                <td>Email@sun</td>
+            </tr> -->
+        </tbody>
+    </table>
+</body>
+<script>
+    let tbody = document.getElementById("tbody");
+    let id = document.getElementById("id");
+    let name = document.getElementById("name");
+    // let email = document.getElementById("email");
+    function addRow(){
+        let row = tbody.insertRow();//row = tr (insertRow use to create new row in table)
+        let td_1 = row.insertCell(0);//(insertCell() use to create new column in row)
+        let td_2 = row.insertCell(1);//(insertCell() use to create new column in row)
+        td_1.innerText = id.value.trim();
+        td_2.innerText = name.value.trim();
+
+    }
+</script>
+</html>

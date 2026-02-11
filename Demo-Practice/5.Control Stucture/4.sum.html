@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="number">
+    <button onclick="Click()"> Click </button><br>
+    <span>=== Sum Calculator ===</span><br>
+    <span id="result"></span><br>
+    <span id="finalSum"></span>
+
+    <script>
+        let number = document.getElementById("number");
+        let getresult = document.getElementById("result");
+        // let sum = 0;
+        function Click(){
+            getresult.innerHTML = "";
+            let sum = 0;
+            let i = 1;
+            while(i <= number.value){
+                sum += i;//assignment form
+                getresult.innerHTML += `Adding ${i}: sum = ${sum}<br>`;
+                i++;
+            }
+            document.getElementById("finalSum").innerHTML = `Final sum of 1 to ${number.value} = ${sum}`;
+
+            ////////////////////////////////////////////////////////////////////////////////////
+        }
+    </script>
+</body>
+</html>

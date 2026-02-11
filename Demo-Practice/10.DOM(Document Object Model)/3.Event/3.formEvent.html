@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- form event -->
+    <select name="" id="subject" onchange="testEvent()">
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="Javascript">Javascript</option>
+    </select>
+    <input type="text" id="test" onkeypress="testEvent()" placeholder="onfocus">
+    <input type="text" id="test" onkeydown="testEvent()" placeholder="onfocusout">
+    <div id="result">❤️</div>
+</body>
+<script>
+    let result = document.getElementById("result");
+    let subject = document.getElementById("subject");
+    function testEvent(){
+        result.innerHTML = subject.value;
+    }
+</script>
+</html>

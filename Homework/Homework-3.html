@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+    <form action="" id="reset">
+        <label for="">ID : </label>
+        <input style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="number" id = "id"><br><br>
+        <small style="color: #bc1212;" id="error_id"></small>
+        <label for="">Name : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="text" id = "name"><br><br>
+        <small style="color: #bc1212;" id="error_name"></small>
+        <label for="">Email : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="email" id = "email"><br><br>
+        <small style="color: #bc1212;" id="error_email"></small>
+        <label for="">Age : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="number" id = "age"><br><br>
+        <small style="color: #bc1212;" id="error_age"></small>
+        <button style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="submit" onclick="Submit()">Submit</button>
+    </form>
+    <span id="result"></span>
+
+    <script>
+        let id = document.getElementById("id");
+        let name = document.getElementById("name");
+        let email = document.getElementById("email");
+        let age = document.getElementById("age");
+        let error_id = document.getElementById("error_id");
+        let error_name = document.getElementById("error_name");
+        let error_email = document.getElementById("error_email");
+        let error_age = document.getElementById("error_age");
+        let students = [];
+        function Submit(){
+            event.preventDefault(); 
+            let student={ 
+                            id: id.value,
+                            name: name.value,
+                            email: email.value,
+                            age: age.value};
+            if((id.value) != ''){
+                id.style.border = "2px solid black";  
+                error_id.innerHTML = '';
+            }else{
+                console.log(error_id.innerHTML = `Please input ID! <br><br>`);
+                id.style.border = "2px solid red";  
+            }   
+
+            if((name.value) != ''){
+                name.style.border = "2px solid black";  
+                error_name.innerHTML = '';
+            }else{
+                console.log(error_name.innerHTML = `Please input Name! <br><br>`);
+                name.style.border = "2px solid red";  
+            } 
+
+            if((email.value) != ''){
+                email.style.border = "2px solid black";  
+                error_email.innerHTML = '';
+            }else{
+                console.log(error_email.innerHTML = `Please input Email! <br><br>`);
+                email.style.border = "2px solid red";  
+            }   
+            
+            if((age.value) != ''){
+                age.style.border = "2px solid black";  
+                error_age.innerHTML = '';
+            }else{
+                console.log(error_age.innerHTML = `Please input Age! <br><br>`);
+                age.style.border = "2px solid red";  
+            }  
+            // if(id.value && name.value && email.value && age.value){
+                // let student={ 
+                //             id: id.value,
+                //             name: name.value,
+                //             email: email.value,
+            //                 age: age.value};
+            //     students.push(student);
+            // }
+            if(student.id && student.name && student.email && student.age){
+                let student={ 
+                            id: id.value,
+                            name: name.value,
+                            email: email.value,
+                            age: age.value};
+                students.push(student);
+            }
+
+            for (let index in students) { 
+                // console.log(students);             
+                console.log(students[index].id);
+                console.log(students[index].name);
+                console.log(students[index].email);
+                console.log(students[index].age);
+            }
+             
+            reset.reset();
+        }
+    </script>
+</body>
+</html>

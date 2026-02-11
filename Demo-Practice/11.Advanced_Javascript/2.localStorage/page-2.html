@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 2.get data from localStorage in page-1(data is that get from localStorage is string)
+        // **...localStorage.getItem("key_name");
+        let Age = localStorage.getItem('age');
+        console.log(Age);//result 19 is string
+        console.log(Number(Age));// 19 data is string
+        let getStudent = JSON.parse(localStorage.getItem('Student'));
+        console.log(getStudent);
+        let getName = localStorage.getItem('names');
+        console.log(getName[0]);
+        localStorage.clear;
+        
+    </script>
+</body>
+</html>

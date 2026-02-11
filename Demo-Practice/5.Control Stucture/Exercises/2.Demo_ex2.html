@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <form id="loginform" onsubmit="Login(event)">
+          <label for="">Email : </label>
+          <input type="text" id="email"><br><br>
+          <label for="">Password : </label>
+          <input type="text" id="password"><br><br>
+          <button type="submit">Login</button>
+     </form>
+
+     <script>
+          let loginform = document.getElementById("loginform");
+          let email = document.getElementById("email");
+          let password = document.getElementById("password");
+
+          let secretemail = "sunflower@gmail.com.kh";
+          let secretpassword = "Sunflower@redmoon007";
+
+          function Login(event){
+               event.preventDefault();
+               
+               if(email.value != secretemail || password.value != secretpassword){
+                    console.log("Please input again!");
+               }else{
+                    console.log("Login successful!");
+               }
+
+               loginform.reset();
+               // console.log(email);
+          }
+     </script>
+</body>
+</html>

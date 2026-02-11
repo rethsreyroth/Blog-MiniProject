@@ -1,0 +1,1 @@
+alert("Internal Javascript")

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="Add()">Add Student</button>
+    <script>
+        // let name = "Sara";
+        // let age = 19;
+        // let isTrue = true;
+        // ///set data to localStorage
+        // // **...localStorage.setItem("keyName", "value")
+        // localStorage.setItem("user_name", name);
+        // localStorage.setItem("age", age);
+        // localStorage.setItem("isTrue", isTrue);
+
+
+        ///JSON.stringify() use with object and array type
+        let student = {id : 1, name: "Sunoo"};
+        localStorage.setItem("Student", JSON.stringify(student));
+        let names = ['Navy', 'Markara'];
+        localStorage.setItem('names', JSON.stringify(names));
+        let arrStudent = ['Sun', student];
+        console.log(arrStudent.length)
+        localStorage.setItem('Array_Student', JSON.stringify(arrStudent));
+
+        // 2.get data from localStorage(data is that get from localStorage is string)
+        // **...localStorage.getItem("key_name");
+        let Age = localStorage.getItem('age');
+        console.log(Age);//result 19 is string
+        console.log(Number(Age));// 19 data is string
+        let getStudent = JSON.parse(localStorage.getItem('Student'));
+        console.log(getStudent);
+        let getName = localStorage.getItem('names');
+        console.log(getName[0]);
+
+
+        let Students = [];
+        function Add(){
+            Students.push(student);
+            localStorage.setItem('student_list', JSON.stringify(Students));
+        }
+
+
+        // // 3.remove item in localStorage
+        // // localStorage.removeItem("keyName");
+        // // localStorage.removeItem('user_name');
+        // // localStorage.removeItem('Array_Student');
+
+        // // 4.remove all key and value in localstorage
+        localStorage.clear();
+
+
+    </script>
+</body>
+</html>

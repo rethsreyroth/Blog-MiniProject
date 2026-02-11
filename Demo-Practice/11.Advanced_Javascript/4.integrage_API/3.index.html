@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="formCreate">
+        <label for="">Title</label>
+        <input type="text" id="title">
+        <label for="">Content</label>
+        <input type="text" id="content">
+        <label for="">Image Url</label>
+        <input type="text" id="img_url">
+        <br><br>
+        <button type="submit">Create</button>
+    </form>
+</body>
+<script>
+    let formCreate = document.getElementById("formCreate");
+    let title = document.getElementById("title");
+    let content = document.getElementById("content");
+    let img_url = document.getElementById("img_url");
+    // let baseUrl = "https://tjjnxfb2-8000.asse.devtunnels.ms";
+    
+    formCreate.onsubmit = (event) =>{
+        event.preventDefault();
+        let article = {
+            "title": title.value,
+            "content": content.value,
+            "image_url": img_url.value
+        }
+        // alert(JSON.stringify(article))
+
+        fetch("https://tjjnxfb2-8000.asse.devtunnels.ms/articles/", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(article)
+        })
+        .then(res => res.json())
+        .then(article =>{
+            if(article.id){
+                alert("ssss");
+            }
+        })
+        
+    }
+
+</script>
+</html>

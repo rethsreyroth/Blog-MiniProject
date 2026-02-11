@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="name">
+    <button onclick="Addname()">Add Name</button>
+    <div id="result"></div>
+    <script>
+        // build-in function Javascript គឹជាfunctionដែលមានស្រាប់​នៅក្នុងភាសាJavascript
+        // រាល់build-in​​ function​នីមួយៗមានតួនាទិផ្សេងៗគ្នា
+
+        // push()មានតួនាទីadd new element to array in last index
+        // >>>.. arrayname.push(element)
+        // let numbers = [1,2,3,4];
+        // numbers.push(5,6,7);
+        // console.log(numbers);
+
+        
+        let name = document.getElementById("name");
+        let result = document.getElementById("result");
+        let listName = [];
+        
+        function Addname(){
+            // console.log(listName);
+            // console.log(name.value);
+            listName.push(name.value);
+            // console.log(listName);
+            for(let i in listName){
+                // result.innerHTML = "";
+                console.log(result.innerHTML += `ID : ${Number(i) + 1}.${listName[i]} <br>`)
+            }
+            
+        }
+    </script>
+</body>
+</html>

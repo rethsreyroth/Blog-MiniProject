@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="width: 250px; padding: 25px; margin: auto; border: 2px solid lightskyblue;">
+        <button type="text"style="padding: 8px 15px; font-size: 15px;" onclick="Click('-')"> - </button>
+        <span id="result" style="padding: 8px 15px; font-size: 18px;"></span>
+        <button type="text" style="padding: 8px 15px; font-size: 15px;" onclick="Click('+')"> + </button>
+    </div>
+    <script>
+        let result = document.getElementById("result");
+        result.innerHTML = `0`;
+        function Click(a){
+            if(a == '-'){
+                result.innerHTML -= 1;
+            }
+            if(a == '+'){
+                result.innerHTML ++;
+            }
+            return result.innerHTML;
+        }
+    </script>
+</body>
+</html>

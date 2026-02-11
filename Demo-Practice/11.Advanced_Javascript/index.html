@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1.Sytax error
+        // function test(){
+        //     console.log("Sytax error");             
+        // 
+
+        // 2.reference error
+        // console.log(age);
+
+        // 3.type error
+        // let name = "Luca";
+        // let result = name.toLocalsString();
+        // console.log(result);
+
+        // 4.range error
+        // let n = new Array(-1);
+
+        // 5.costom error
+        // let age = 18;
+        // age >= 18?console.log("You can vote!"):console.log("You can't vote");
+
+        try{
+            let sum = n + 2;
+            console.log(sum);
+        }catch(error){
+            console.error("Error");
+            console.log("Error");
+        }finally{
+            console.log("😁");
+        }
+        console.log("The end");
+
+    </script>
+</body>
+</html>

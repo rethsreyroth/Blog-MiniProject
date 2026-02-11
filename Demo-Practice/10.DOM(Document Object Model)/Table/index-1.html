@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- style 1 -->
+    <input type="text" id="id" placeholder="Enter ID"><br><br>
+    <input type="text" id="name" placeholder="Enter Name"><br><br>
+    <input type="text" id="email" placeholder="Enter Email"><br><br>
+
+    <button onclick="addRow()">Add</button><br><br>
+    <table border="1px">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            <!-- <tr>
+                <td>1001</td>
+                <td>Lida</td>
+                <td>Email@sun</td>
+            </tr> -->
+        </tbody>
+    </table>
+</body>
+<script>
+    let tbody = document.getElementById("tbody");
+    let id = document.getElementById("id");
+    let name = document.getElementById("name");
+    let email = document.getElementById("email");
+    function addRow(){
+        tbody.innerHTML += `
+                <tr>
+                    <td>${id.value.trim()}</td>
+                    <td>${name.value.trim()}</td>
+                    <td>${email.value.trim()}</td>
+                </tr>
+        `;
+    }
+</script>
+</html>

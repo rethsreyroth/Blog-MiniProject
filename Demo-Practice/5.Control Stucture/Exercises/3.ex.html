@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="clickform" onsubmit="Click(event)">
+        <label for="">Input Number : </label>
+        <input type="text" id="number">
+        <button type="submit"> = </button>
+    </form>
+    <h4 id="before"></h4>
+    <h4 id="after"></h4>
+</body>
+<script>
+    let clickform = document.getElementById("clickform");
+    let number = document.getElementById("number");
+    let before = document.getElementById("before");
+    let after = document.getElementById("after");
+
+    function Click(event){
+        event.preventDefault();
+
+        before.innerText = "Number Before increase 10 : " + number.value;
+        // after.innerText = "Number After increase 10 : " + eval(number.value + "+" + 10);
+        console.log(after.innerText = "Number After increase 10 : " + (Number(number.value) + 10))
+    }
+
+</script>
+</html>

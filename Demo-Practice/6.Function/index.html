@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="SumNumber()">Sum</button>
+    <button onclick="SumNumber()">Sum</button>
+
+    <button id="btn">Style4</button>
+
+    <script>
+        let x = 10;
+        let y = 20;
+
+        ///style 1
+        function SumNumber(){
+            let sum = x + y;
+            console.log(sum);
+        }
+        //call function
+        // SumNumber();
+
+        ///style 2
+        // let ShowStyle2 = function(){
+        //     console.log("Create Fuction by style2");
+        // }
+        // ShowStyle2 = function(){
+        //     console.log("Create Fuction by style2");
+        // }
+        // ShowStyle2();
+        
+        ///style 3 it is popular because it has the faster proccess
+        // let ShowStyle3 = () =>{
+        //     console.log("function style 2 : arrow function");
+        // }
+        // ShowStyle3();
+
+        ///style 4
+        document.getElementById("btn").onclick = function(){
+            console.log("Create fuction by style 4");
+            SumNumber();
+        }
+
+    </script>
+</body>
+</html>

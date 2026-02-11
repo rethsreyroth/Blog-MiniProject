@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Modern Calculator</title>
+     <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="calculator">
+        <div class="display" id="result">0</div>
+
+        <div class="buttons">
+            <button onclick="sum()" class="op">+</button>
+            <button onclick="substract()" class="op">-</button>
+            <button onclick="multiplication()" class="op">x</button>
+            <button onclick="divistion()" class="op">÷</button>
+
+            <button onclick="number9()" class="num">9</button>
+            <button onclick="number8()" class="num">8</button>
+            <button onclick="number7()" class="num">7</button>
+            <button onclick="number6()" class="num">6</button>
+
+            <button onclick="number5()" class="num">5</button>
+            <button onclick="number4()" class="num">4</button>
+            <button onclick="number3()" class="num">3</button>
+            <button onclick="number2()" class="num">2</button>
+
+            <button onclick="number0()" class="num">0</button>
+            <button onclick="number1()" class="num">1</button>
+            <button onclick="calculateResult()" class="equal">=</button>
+            <button onclick="clearResult()" class="clear">C</button>
+        </div>
+    </div>
+    <script>
+        let getResult = document.getElementById('result');
+        function number1() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '1';}
+            else{
+                getResult.innerText += '1';
+            }
+        }
+        function number2() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '2';}
+            else{
+                getResult.innerText += '2';
+            }
+        }
+        function number3() {
+           if(getResult.innerText == 0){
+                getResult.innerText = '3';}
+            else{
+                getResult.innerText += '3';
+            }
+        }
+        function number4() {9
+           if(getResult.innerText == 0){
+                getResult.innerText = '4';}
+            else{
+                getResult.innerText += '4';
+            }
+        }
+        function number5() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '5';}
+            else{
+                getResult.innerText += '5';
+            }
+        }
+        function number6() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '6';}
+            else{
+                getResult.innerText += '6';
+            }
+        }
+        function number7() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '7';}
+            else{
+                getResult.innerText += '7';
+            }
+        } function number8() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '8';}
+            else{
+                getResult.innerText += '8';
+            }
+        }
+        function number9() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '9';}
+            else{
+                getResult.innerText += '9';
+            }
+        }
+        function number0() {
+            if(getResult.innerText == 0){
+                getResult.innerText = '0';}
+            else{
+                getResult.innerText += '0';
+            }
+        } function sum() {
+            if(getResult.innerText != 0)
+                getResult.innerText += '+';
+        } function substract() {
+            if(getResult.innerText != 0)
+                getResult.innerText += '-';
+        }
+        function multiplication() {
+            if(getResult.innerText != 0)
+                getResult.innerText += '*';
+        }
+        function divistion() {
+            if(getResult.innerText != 0){   
+                getResult.innerText += '/';
+            }
+        }
+        function calculateResult() {
+            let result = eval(getResult.innerHTML);
+            getResult.innerText = result;
+            console.log(getResult.innerText);
+        }
+        function clearResult() {
+            getResult.innerText = "0";
+        }        
+    </script>
+</body>
+
+</html>

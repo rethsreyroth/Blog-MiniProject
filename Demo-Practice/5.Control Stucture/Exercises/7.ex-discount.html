@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="Check()">
+        <input style="padding: 8px; border: 2px solid black; border-radius: 5px;" type="text" id="price" placeholder="Enter Price">
+        <button style="padding: 8px; color: white; border: 2px solid black; background-color: cornflowerblue; border-radius: 5px;" type="submit">Check Price</button>
+    </form><br>
+    <span id="total">Total Price: </span><br><br>
+    <Span id="discount">Discount : </Span><br><br>
+    <span id="final">Final Price :</span><br></b>
+</body>
+<script>
+    function Check(){
+        event.preventDefault();
+        let price = document.getElementById("price").value;
+        // console.log(price);
+        let total = document.getElementById("total");
+        let discount = document.getElementById("discount");
+        let final = document.getElementById("final");
+        let Discount = 10;
+        let final_price = price - (price * Discount / 100);
+        if(price >= 100){
+            total.innerText = "Total Price : " + price + '$';
+            discount.innerHTML = "Discoutn : " + Discount + "%";
+            final.innerText = "Final Price : " + final_price + "$";
+        }else{
+            total.innerText = "Total Price : " + price + "$";
+            discount.innerHTML = "Discount : 0 %";
+            final.innerText = "Final Price : " + price + "$";
+        }
+    }
+</script>
+</html>

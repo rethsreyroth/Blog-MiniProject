@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <h1>Login</h1>
+        <label for="email">Email : </label>
+        <input type="email" id="email"><br><br>
+        <label for="password">Password : </label>
+        <input type="text" id="password"><br><br>
+        <button type="button" onclick="login()">Login</button>
+    </form>
+</body>
+<script>
+    function login(){
+        let getEmail = document.getElementById('email');
+        let getPass = document.getElementById('password').value;
+        console.log(getEmail.value);
+        console.log(getPass);
+        
+    }
+</script>
+</html>

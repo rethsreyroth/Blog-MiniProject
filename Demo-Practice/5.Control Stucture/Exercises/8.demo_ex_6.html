@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>ex-4</title>
+</head>
+
+<body>
+    <label>Enter a day by number (1-7)</label><br>
+    <input type="number" id="day">
+    <button onclick="checkDay()">Check</button>
+    <div id="result"></div>
+
+    <script>
+        function checkDay(){
+            let getDay = document.getElementById("day");
+            let result = document.getElementById("result");
+            let day;
+            if(getDay.value < 1 || getDay.value > 7){
+                result.innerText = "Day: Invalid day number! plase enter number 1-7"
+
+            }else{
+                switch(Number(getDay.value)){
+                        case 1:
+                            day = `Day: Monday `;
+                            break;
+                        case 2:
+                            day = `Day: Tuseday `;
+                            break;
+                        case 3:
+                            day = `Day: Wednesday `;
+                            break;
+                        case 4:
+                            day = `Day: Thusday `;
+                            break;
+                        case 5:
+                            day = `Day: Friday `;
+                            break;
+                        case 6:
+                            day = `Day: Saturday `;
+                            break;
+                        case 7:
+                            day = `Day: Sunday `;
+                            break;
+                }
+                let type =  (getDay.value == 6 || getDay.value == 7)?"Weekend": "Weekday";
+                result.innerHTML = `${day} <br> Type: ${type}`
+            }  
+    }
+    </script>
+</body>
+
+</html>

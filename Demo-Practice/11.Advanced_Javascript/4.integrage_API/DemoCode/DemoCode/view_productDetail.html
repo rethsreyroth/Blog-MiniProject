@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Detail</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./asset/style/main.css">
+  
+</head>
+<body>
+
+<!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MyShop</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./auth/login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./auth//register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="product_detail"></div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+    let param = window.location.search;//get param from url result (?id = value)
+    console.log(param)
+    let id = new URLSearchParams(param).get("id");
+    console.log(id);
+    
+    fetch('https://dummyjson.com/products/'+id)
+    .then(res => res.json())
+    .then(productDetail =>{
+        console.log(productDetail)
+        let Detail = `
+            <!-- Product Detail -->
+            <div class="container my-5">
+                <div class="row g-4">
+
+                    <!-- Image -->
+                    <div class="col-md-6">
+                    <img
+                        src="${productDetail.thumbnail}"
+                        alt="Product Image"
+                        class="product-img shadow"
+                    >
+                    </div>
+
+                    <!-- Info -->
+                    <div class="col-md-6">
+                        <span class="badge bg-secondary category-badge mb-2">Electronics</span>
+
+                        <h2 class="mt-2">Wireless Headphones</h2>
+
+                        <p class="price">$${productDetail.price}</p>
+                        <p class="stock"> stock: 3</p>
+
+                        <p class="text-muted">
+                        High-quality wireless headphones with noise cancellation,
+                        long battery life, and crystal-clear sound. Perfect for music,
+                        calls, and daily use.
+                        </p>
+                        <!-- Quantity -->
+                        <div class="mb-3">
+                        <label class="form-label">Quantity</label>
+                        <input type="number" class="form-control w-25" value="1" min="1">
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="d-flex gap-3">
+                        <button class="btn btn-success px-4">
+                            Add to Cart
+                        </button>
+                        <button class="btn btn-outline-secondary" onclick="back()">
+                            Back
+                        </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        `
+        document.querySelector("#product_detail").innerHTML = Detail;
+    })
+
+    function back(){
+        window.history.back()//back to product.html page
+    }
+</script>
+
+</html>

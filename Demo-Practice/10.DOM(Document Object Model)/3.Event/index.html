@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- mouse event -->
+    <button onclick="testEvent()">onclick</button>
+    <button ondblclick="testEvent()">ondbclick</button>
+    <button onmousedown="testEvent()">onmousedown</button>
+    <button onmouseup="testEvent()">onmouseup</button>
+    <button onmouseover="testEvent()">onmouseover</button>
+    <button onmousemove="testEvent()">onmousemove</button>
+    <button onmouseout="testEvent()">onmouseout</button>
+    <br><br>
+
+    <!-- <button onclick="love()" style="background-color: #f4473d; color: white;">Love</button>
+    <button ondblclick="smile()" style="background-color: #fab587; color: white;">Smile</button>
+    <button onmouseover="cry()" style="background-color: #c4aef2; color: white;">Love</button>
+    <div id="m"></div> -->
+
+    <!-- Key event -->
+    <input type="text" id="test" onkeypress="testEvent()" placeholder="key press">
+    <input type="text" id="test" onkeydown="testEvent()" placeholder="key down">
+    <input type="text" id="test" onkeyup="testEvent()" placeholder="key up">
+    <div id="result"></div>
+    
+</body>
+<script>
+    let test = document.getElementById("test");
+    let result = document.getElementById("result");
+
+    function testEvent(){
+        result.innerHTML = "❤️"+test.value;
+    }
+
+    let m = document.getElementById("m");
+    function love(){
+        m.innerHTML = "❤️"// windown key and key:
+    }
+    function smile(){
+        m.innerHTML = "😊"
+    }
+    function cry(){
+        m.innerHTML = "🥺"
+    }
+
+</script>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="subject">
+        <button onclick="getResult('HTML')">HTML</button>
+        <button onclick="getResult('CSS')">CSS</button>
+        <button onclick="getResult('javaScript')">JavaScript</button>
+        <button onclick="getResult('Vue js')">Vue js</button>
+        <button onclick="getResult('PHP')">PHP</button>
+        <button onclick="getResult('Laravel')">Laravel</button>
+    </div>
+    <div id="result_subject">Result is : </div>
+</body>
+<script>
+    let result_subject = document.getElementById("result_subject");
+    function getResult(Result){
+        result_subject.innerHTML = `Result is : ${Result}`;
+    }
+</script>
+</html>

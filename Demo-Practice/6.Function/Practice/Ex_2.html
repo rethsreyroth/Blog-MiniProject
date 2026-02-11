@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num">
+    <button onclick="Click()"> = </button>
+    <div id="Result">Factorial is : </div>
+    <script>
+            console.log(33)
+
+        let num = document.getElementById("num");
+        let Result = document.getElementById("Result");  
+        function Click(){
+            console.log(calculateFactorial(num.value));
+        }      
+        calculateFactorial = (n) =>{
+            let formart = "";
+            let f = 1;
+            for(let i = 1; i <= n; i++){
+                if(i < n){
+                    formart = formart +  `${i}x`
+                }else{
+                    formart +=  `${i} = `
+                }
+                f *= i;
+            }
+            return Result.innerHTML = `Factorial of (${n}!) is : ${formart} ${f}`;
+        }
+        // calculateFactorial(n);
+    </script>
+     
+</body>
+</html>

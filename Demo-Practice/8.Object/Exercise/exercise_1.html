@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+    <form action="" id="reset">
+        <label for="">ID : </label>
+        <input style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="number" id = "id">
+        <label for="">Name : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="text" id = "name"><br><br>
+        <label for="">Email : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="email" id = "email"><br><br>
+        <label for="">Age : </label>
+        <input  style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="number" id = "age"><br><br>
+        <button style="padding: 8px; border: 2px solid #1f59eda9; border-radius: 3px;" type="submit" onclick="Submit()">Submit</button>
+    </form>
+    <span id="error" style="color: #bc1212;"></span>
+    <span id="result"></span>
+
+    <script>
+        let id = document.getElementById("id");
+        let name = document.getElementById("name");
+        let email = document.getElementById("email");
+        let age = document.getElementById("age");
+        let result = document.getElementById("result");
+        let error = document.getElementById("error");
+        let students = [];
+        function Submit(){
+            event.preventDefault(); 
+            result.innerHTML = "";
+            let student={id: id.value.trim(),
+                        name: name.value.trim(),
+                        email: email.value.trim(),
+                        age: age.value.trim()
+                    };
+
+            if((student.id && student.name && student.email && student.age) != ''){
+                error.innerHTML = '';
+                students.push(student);
+            }else{
+                console.log(error.innerHTML = `Please input information! <br>`);  
+            }   
+
+            for (let index in students) {              
+                // console.log(students[index].id);
+                // console.log(students[index].name);
+                // console.log(students[index].email);
+                // console.log(students[index].age);
+                console.log(result.innerHTML += `Student${Number(index)+1}:<br>ID:${students[index].id}<br>Name:${students[index].name}<br>Email:${students[index].email}<br>Age:${students[index].age}<br><br>`); 
+            }
+             
+            reset.reset();
+        }
+    </script>
+</body>
+</html>

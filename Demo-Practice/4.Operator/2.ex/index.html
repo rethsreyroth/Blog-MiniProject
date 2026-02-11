@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Practice-1</title>
+</head>
+<body>
+     <div>
+          <input id="num1" type="text">
+          <select id="calculate">
+               <option value="+">+</option>
+               <option value="-">-</option>
+               <option value="*">*</option>
+               <option value="/">/</option>
+               <option value="%">%</option>
+          </select>
+          <input id="num2" type="text">
+          <button id="rs" onclick="Result()"> = </button>
+     </div><br>
+     <div id="result"> Result is : </div>
+</body>
+
+<script>
+     function Result(){
+          let cal = document.getElementById("calculate");
+          let num1 = document.getElementById("num1").value;
+          let num2 = document.getElementById("num2").value;
+          let result_sum = num1 + cal.value + num2;
+      
+          // console.log(eval(num1 + cal.value + num2));
+          // document.getElementById("rs").innerText = " = " + eval(result_sum);
+          // document.getElementById("result").innerText = "Result is : " + num1 + " " + cal.value + " " + num2 + " = " + eval(result_sum);
+
+          document.getElementById("result").innerText = `Result is : ${num1} ${cal.value} ${num2} = ${eval(result_sum)}`;
+          
+          document.getElementById("num1").value = "";
+          document.getElementById("num2").value = "";
+     }
+</script>
+</html>

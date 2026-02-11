@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2px">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            
+        </tbody>
+    </table>
+
+    <script>
+        //***...CRUD (C = create , R = read, U = update, D = delete) 
+
+        const URL = 'https://api-crud-yrvv.onrender.com/api/tutorials';
+        // fetch(URL, Option)
+        // .then()
+        // .then()
+        // .catch()
+
+        fetch(URL)
+        .then(res => res.json())// convert to json // res = response
+        .then(data =>{
+            console.log(data);
+            for(let item of data){
+                console.log(item);
+                let tr = `
+                    <tr>
+                        <td>${item.id}</td>
+                        <td>${item.title}</td>
+                        <td>${item.description}</td>
+                    </tr>
+                `;
+                document.getElementById("tbody").innerHTML += tr;
+            }
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="Click()">
+        <label for="">Enter a day number(1-7) </label><br><br>
+        <input type="text" name="" id="day_number">
+        <button type="submit">Click</button>
+    </form><br>
+    <span id="day"></span><br>
+    <span id="week"></span>
+</body>
+<script>
+    let number = document.getElementById("day_number");
+    let day = document.getElementById("day");
+    let week = document.getElementById("week");
+    function Click(){
+        event.preventDefault();
+        if(number.value < 1 || number.value > 7){
+            day.innerHTML = "Day : Invalid day number! Please Enter 1->7";
+        }else{
+            switch(eval(number.value)){
+                case 1:
+                    day.innerHTML = "Day : Monday";
+                    break;
+                case 2:
+                    day.innerHTML = "Day : Tuesdya";
+                    break;
+                case 3:
+                    day.innerHTML = "Day : Wednesday";
+                    break;
+                case 4:
+                    day.innerHTML = "Day : Thursday";
+                    break;
+                case 5:
+                    day.innerHTML = "Day : Friday";
+                    break;
+                case 6:
+                    day.innerHTML = "Day : Saturday";
+                    break;
+                default : 
+                    day.innerHTML = "Day : Sunday";
+                    break;
+            }
+            // ternary operator
+            let type = (number.value == 6 || number.value == 7)?"It's a weekend": "It's a weekday";
+            week.innerHTML = `Type: ${type}`;
+        }
+    }
+        
+</script>
+</html>

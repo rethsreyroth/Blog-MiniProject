@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="name" name="name">Sun</p>
+    <p class="name" name="name">Moon</p>
+    <p class="age">19</p>
+
+    <input type="radio" name="subject" value="HTML">
+    <input type="radio" name="subject" value="CSS">
+    <input type="radio" name="subject" value="Bootstrap">
+    <input type="radio" name="subject" value="Javascript">
+
+    <h3>Letters</h3>
+    A:<input type="radio" name="letter" value="A">
+    B:<input type="radio" name="letter" value="A">
+    C:<input type="radio" name="letter" value="A">
+    <button onclick="getletter()">Submit</button>
+
+</body>
+<script>
+    //**...getElementsByClassName use to get element by class name return HTMLCollection(store on HTMLCollection)
+    //**...HTMLCollection can't use with forEach()
+    // let name = document.getElementsByClassName("name");
+    // let age = document.getElementsByClassName("age");
+    // console.log(age);
+    // for(let element of name){
+    //     console.log(i);
+    // }
+
+
+    //**...getElementsByName use to get element by name return Nodelist//can use with forEach()
+    // let subjects = document.getElementsByName("subject");//form input
+    // console.log(subjects);
+    // for(let e of subjects){
+    //     console.log(e);
+    // }
+    // let name = document.getElementsByName("name");
+    // console.log(name);
+
+
+
+    // **...checked
+    let letters = document.getElementsByName("letter");
+    // **...element.checked
+    // for(let i of letters){
+    //     console.log(i);
+    // }
+
+    function getletter(){
+        // alert(1)
+        console.log(letters);
+        
+        for(let l of letters){
+            //l.checked = true
+            if(l.checked){
+                console.log(l.value);
+            }
+        }
+    }
+
+
+</script>
+</html>

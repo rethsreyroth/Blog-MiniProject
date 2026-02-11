@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form with Table Below</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+<body>
+  <div class="container mt-5">
+    <h2 class="title-form">Create New Item</h2>
+
+    <!-- Form -->
+    <form id="my-form">
+      <label for="">Data Publish</label>
+      <input type="checkbox" id = "publish" onclick="getItems()">
+      <!-- Title -->
+      <div class="mb-3">
+        <label for="title" class="form-label fw-bold">Title</label>
+        <input type="text" class="form-control" id="title" placeholder="Enter title" >
+        <span id = 'error-title' class="text-danger"></span>
+      </div>
+
+      <!-- Description -->
+      <div class="mb-3">
+        <label for="description" class="form-label fw-bold">Description</label>
+        <textarea class="form-control" id="description" rows="3" placeholder="Enter description" ></textarea>
+        <span id = 'error-description' class="text-danger"></span>
+
+      </div>
+
+      <!-- Published -->
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="published">
+        <label class="form-check-label" for="published">Published</label>
+      </div>
+
+      <!-- Submit -->
+      <button id="BTN" type="submit" class="btn btn-primary" onclick="mainAction()">Submit</button>
+    </form>
+
+    <!-- Table -->
+    <table class="table table-bordered table-striped mt-4">
+      <thead class="table-blue">
+        <tr>
+          <th>#</th>
+          <th>Title</th>
+          <th>Description</th>
+          <th>Published</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+        <tbody id="postTableBody" class="text-center">
+        <!-- <tr>
+            <td>1</td>
+            <td>Sample Title</td>
+            <td>This is a sample description to show how data will look in the table.</td>
+            <td class="text-success">Yes</td>
+            <td>
+            <button class="btn btn-sm btn-warning me-1">Edit</button>
+            <button class="btn btn-sm btn-danger">Delete</button>
+            </td>
+        </tr>
+          <tr>
+            <td>1</td>
+            <td>Sample Title</td>
+            <td>This is a sample description to show how data will look in the table.</td>
+            <td class="text-danger">No</td>
+            <td>
+            <button class="btn btn-sm btn-warning me-1">Edit</button>
+            <button class="btn btn-sm btn-danger">Delete</button>
+            </td>
+        </tr> -->
+        </tbody>
+    </table>
+  </div>
+
+
+  <!-- Bootstrap JS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- <script src="main.js"></script> -->
+   <script src="script.js"></script>
+</body>
+</html>

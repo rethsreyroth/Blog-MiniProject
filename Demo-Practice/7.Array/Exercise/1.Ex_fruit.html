@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1</title>
+</head>
+<body>
+    <form action="" id="reset">
+        <label for="">Enter Fruit</label><br>
+        <input type="text" id="fruit">
+        <button type="submit" onclick="Add()">Add</button><br>
+    </form>
+    <span id="error" style="color: #bc1212;"></span>
+    <span id="result">Fruit : </span>
+    <script>
+        
+        let result = document.getElementById("result");
+        let error = document.getElementById("error");
+        let Fruit = [];
+        Add = () =>{
+            let getfruit = document.getElementById("fruit").value.trim();//use function trim() for cut space
+            event.preventDefault();
+            result.innerHTML = '';
+            // let Fruitrevers = Fruit.reverse();
+            if(getfruit != ""){ 
+                Fruit.push(getfruit);
+                for (let i in Fruit) {
+                    error.innerHTML = '';
+                    result.innerHTML += `id ${Number(i)+1} is ${Fruit[i]}</br> `;
+                }
+            }else{
+                error.innerHTML = `Please input a fruit! <br>`;
+            }
+            reset.reset();
+        }
+                       
+    </script>
+</body>
+</html>

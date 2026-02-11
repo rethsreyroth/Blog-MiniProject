@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 3.classList can use only with class -->
+    <p class="text">welcome</p>
+
+    <script>
+        // 3.classList is a property in dom that use to control with 
+        //element.classList.add("className-1, className-2");
+        let text = document.querySelector(".text");
+        text.classList.add("show","name");
+        console.log(text)
+        //remove()
+        text.classList.remove("name");
+
+        // **toggle use to remove class name if have class name , it create class name if don't have class name
+        // **element.classList.toggle("className")
+        // text.classList.toggleg("name");
+
+        // *contains() use to check value of class name
+        // **element.classList.contains("className")
+        let checkClass = text.classList.contains("name");
+        console.log(checkClass)
+        
+
+    </script>
+</body>
+</html>
